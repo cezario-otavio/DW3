@@ -1,0 +1,37 @@
+#container{}
+
+#cor{color: aquamarine;}
+
+#botao{background: blue;
+        width: 100px;
+        height: 50px;
+}
+
+#quadrados{ width: 230px;
+           height: 210px;
+           flex-wrap: wrap;
+           display: flex;}
+
+.quadrado{ width: 20px;
+           height: 20px;
+           border: 1px solid black;
+           align-items: center;
+           justify-content: center;
+           display: flex;
+           font-size: 10px;}
+
+#retangulo{
+    width: 200px;
+    height: 50px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+#retanguloRosa{
+    background-color: pink;
+}
+
+#retanguloBlack{
+    background-color: black;
+}
+
